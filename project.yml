@@ -1,0 +1,64 @@
+name: Zvukar
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+  developmentLanguage: cs
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Zvukar:
+    type: application
+    platform: iOS
+    sources: [Zvukar]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.zvukar
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "zvuCar"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "appka ovládá zvuk v autě přes bluetooth"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+  ZvukarTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ZvukarTests
+    dependencies:
+      - target: Zvukar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.zvukar.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Zvukar.app/Zvukar"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  ZvukarUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - ZvukarUITests
+    dependencies:
+      - target: Zvukar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.zvukar.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Zvukar
+schemes:
+  Zvukar:
+    build:
+      targets:
+        Zvukar: all
+        ZvukarTests: [test]
+        ZvukarUITests: [test]
+    test:
+      targets: [ZvukarTests, ZvukarUITests]

@@ -1,0 +1,742 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04FCECFF4DD6AC067931579A /* TimeAlignView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E684E193A2426AE1B50A6AF /* TimeAlignView.swift */; };
+		115163ACE1074B409F5E380C /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5CE5C8BCC4A6FE51267069 /* Transport.swift */; };
+		1374CE778A7DBDAA29A0C574 /* TimeAlign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93E67871F9D603485040AA80 /* TimeAlign.swift */; };
+		13F780D197CE63F6822E298F /* MockDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6024B17D75280AD6E593DAE7 /* MockDevice.swift */; };
+		1846643D2C5A4AB24CF78E35 /* ChannelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C94E02F8C18F187BD39A5BC /* ChannelsView.swift */; };
+		210F1E19AB42C5E2B169D545 /* CarTopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3A9B782269FD004F4108F6 /* CarTopView.swift */; };
+		3A5B9E6A68EB10930F3414C5 /* MappingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011D4F07912DC91E54FCF865 /* MappingTests.swift */; };
+		3DC014634EC4033FC2E9FA65 /* ZvukarUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4703A2080E6308BF16AC9D53 /* ZvukarUITests.swift */; };
+		41167D0CD55B2E27FC4ADD6C /* ParamSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9E7877F97E6FF1F55D95182 /* ParamSpec.swift */; };
+		44A06C75CEE4A36612B2A399 /* CarTopViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7FAA714B47E50DEC0F3E43A /* CarTopViewTests.swift */; };
+		52F2C2F2465E48B505681E2E /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C534B077F518EFF2F0835 /* Models.swift */; };
+		5DE0C2FEA3D90F4A2D68C1F6 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5146406E8462D4E6FFA1FB56 /* Haptics.swift */; };
+		6C42117C5DC676FBE7F665CD /* ModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40FB7A380ECC26E265DFC1D0 /* ModelTests.swift */; };
+		72CA52726EEDC6049D811182 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4F9D80B5F01E5F34766A7269 /* Assets.xcassets */; };
+		7601FF14123221B65FC6E8E0 /* Framing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6642EAD430379B2A3E4227 /* Framing.swift */; };
+		7FF820EA826447D269DDA41F /* TransportThreadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B776F5C8E94427935A4D4F /* TransportThreadingTests.swift */; };
+		87F91C5924D7F86F209FBA03 /* StatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC23D2B1EFA15441BB458468 /* StatusView.swift */; };
+		9049AC944C5BF980CC40C59D /* PROTOKOL_VEKTORY.json in Resources */ = {isa = PBXBuildFile; fileRef = B5EA9C9510E07A4486251C52 /* PROTOKOL_VEKTORY.json */; };
+		909DE91830934CB12AE57327 /* TCPTransportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDEE8D912382B1FDCA7C9E67 /* TCPTransportTests.swift */; };
+		90FCB8E2FEEF02C1B9F38A58 /* CarBodyShapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD3990651C39A6135857A7C7 /* CarBodyShapes.swift */; };
+		9583EB0E6013548F3E8842CD /* MessagePump.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD74983F71E82E2F680F82AD /* MessagePump.swift */; };
+		9EC18F5695904F0EFC0B7369 /* DeviceSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F73F747D5D7C259048D69B /* DeviceSettingsTests.swift */; };
+		A2E8C189211A938A086AB18D /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 468648ADA4D85161A9D5B4DC /* Controls.swift */; };
+		A58804084FAF0E53E263A52F /* SoundFeatureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D42D5343D1138D7E1D61BF /* SoundFeatureTests.swift */; };
+		AB22943A301AA659300EF54A /* BLETransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99BB37540116EBAB463D81D9 /* BLETransport.swift */; };
+		B5D421AEF33CDBA3F4FB6C6C /* ResponsivenessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F049CA6A85201665B1B007 /* ResponsivenessTests.swift */; };
+		B646C7FC2443C43019B3413F /* DSPStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11D651006CEB8EE97AD1BDA7 /* DSPStore.swift */; };
+		BB54BA28F80BF694FFACFA56 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EADE2EA5D71AF1D4CBA9C014 /* MainView.swift */; };
+		C2E39BCB7235E872051645A6 /* Throttler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7528CEF5043F77F11F6CD4 /* Throttler.swift */; };
+		D0062E621A24012709ED7065 /* CarSpeaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA8E8FAF34D11A6FCF3C3208 /* CarSpeaker.swift */; };
+		D03AB9034BB8FCB0410C4BD5 /* ZvukarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CC55E95619F297198BFDB3 /* ZvukarApp.swift */; };
+		D41D744D94EF5371D8CA8CE1 /* FramingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFA229B0ABBB5D06A775F89B /* FramingTests.swift */; };
+		DB712B6B06FF108D18AFCBA4 /* SnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497FC62C6718A37FEA30BC96 /* SnapshotTests.swift */; };
+		E7AC0B0397FA685F24FAEDE4 /* SpecAndThrottleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7A01C78ED4EB87BA0ED2D7 /* SpecAndThrottleTests.swift */; };
+		ECC0C56E830A4FE403E9238A /* zvukar_profily.json in Resources */ = {isa = PBXBuildFile; fileRef = 2651DC6FB2C5C189D51F4E17 /* zvukar_profily.json */; };
+		F35F352E0A833774CBEDBF63 /* Profiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC9E022ED99B9A1FF4ADB0D /* Profiles.swift */; };
+		F57058A953407125E660EF45 /* TCPTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0375E217813D0B1952992C /* TCPTransport.swift */; };
+		F837492E88DEA47FABBE2397 /* StoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF60C154DFC5F9A9B7F98DDE /* StoreTests.swift */; };
+		FA4829D64381CFF8E6345589 /* SoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EC504F76079A45E19AD5A93 /* SoundView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		951625E5323EA002345893BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6F17B6F83DC1963CEE822F9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8CF267D7369CB6436E689389;
+			remoteInfo = Zvukar;
+		};
+		A2B9C7A67BECAB1CF67A3F5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6F17B6F83DC1963CEE822F9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8CF267D7369CB6436E689389;
+			remoteInfo = Zvukar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		011D4F07912DC91E54FCF865 /* MappingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MappingTests.swift; sourceTree = "<group>"; };
+		01F049CA6A85201665B1B007 /* ResponsivenessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponsivenessTests.swift; sourceTree = "<group>"; };
+		09F73F747D5D7C259048D69B /* DeviceSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSettingsTests.swift; sourceTree = "<group>"; };
+		0F04E090A23A662A5DBD1192 /* Zvukar.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Zvukar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		11D651006CEB8EE97AD1BDA7 /* DSPStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPStore.swift; sourceTree = "<group>"; };
+		2651DC6FB2C5C189D51F4E17 /* zvukar_profily.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = zvukar_profily.json; sourceTree = "<group>"; };
+		3E5CE5C8BCC4A6FE51267069 /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+		3EC504F76079A45E19AD5A93 /* SoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundView.swift; sourceTree = "<group>"; };
+		40FB7A380ECC26E265DFC1D0 /* ModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTests.swift; sourceTree = "<group>"; };
+		468648ADA4D85161A9D5B4DC /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		4703A2080E6308BF16AC9D53 /* ZvukarUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZvukarUITests.swift; sourceTree = "<group>"; };
+		497FC62C6718A37FEA30BC96 /* SnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotTests.swift; sourceTree = "<group>"; };
+		4E7A01C78ED4EB87BA0ED2D7 /* SpecAndThrottleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecAndThrottleTests.swift; sourceTree = "<group>"; };
+		4F9D80B5F01E5F34766A7269 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5146406E8462D4E6FFA1FB56 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		5C6642EAD430379B2A3E4227 /* Framing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Framing.swift; sourceTree = "<group>"; };
+		6024B17D75280AD6E593DAE7 /* MockDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDevice.swift; sourceTree = "<group>"; };
+		7C94E02F8C18F187BD39A5BC /* ChannelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelsView.swift; sourceTree = "<group>"; };
+		7E684E193A2426AE1B50A6AF /* TimeAlignView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeAlignView.swift; sourceTree = "<group>"; };
+		7F3A9B782269FD004F4108F6 /* CarTopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarTopView.swift; sourceTree = "<group>"; };
+		92D42D5343D1138D7E1D61BF /* SoundFeatureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundFeatureTests.swift; sourceTree = "<group>"; };
+		93E67871F9D603485040AA80 /* TimeAlign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeAlign.swift; sourceTree = "<group>"; };
+		99BB37540116EBAB463D81D9 /* BLETransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLETransport.swift; sourceTree = "<group>"; };
+		9F7528CEF5043F77F11F6CD4 /* Throttler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Throttler.swift; sourceTree = "<group>"; };
+		A7FAA714B47E50DEC0F3E43A /* CarTopViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarTopViewTests.swift; sourceTree = "<group>"; };
+		AD3990651C39A6135857A7C7 /* CarBodyShapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarBodyShapes.swift; sourceTree = "<group>"; };
+		AD74983F71E82E2F680F82AD /* MessagePump.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagePump.swift; sourceTree = "<group>"; };
+		AF60C154DFC5F9A9B7F98DDE /* StoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreTests.swift; sourceTree = "<group>"; };
+		B5EA9C9510E07A4486251C52 /* PROTOKOL_VEKTORY.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = PROTOKOL_VEKTORY.json; sourceTree = "<group>"; };
+		B8CCEC56473357BFDB9A759A /* ZvukarTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ZvukarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9E7877F97E6FF1F55D95182 /* ParamSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParamSpec.swift; sourceTree = "<group>"; };
+		CA8E8FAF34D11A6FCF3C3208 /* CarSpeaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSpeaker.swift; sourceTree = "<group>"; };
+		D1CC55E95619F297198BFDB3 /* ZvukarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZvukarApp.swift; sourceTree = "<group>"; };
+		DFA229B0ABBB5D06A775F89B /* FramingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FramingTests.swift; sourceTree = "<group>"; };
+		E04C534B077F518EFF2F0835 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E2F50DA3A1885A91111614BB /* ZvukarUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ZvukarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EADE2EA5D71AF1D4CBA9C014 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		EDEE8D912382B1FDCA7C9E67 /* TCPTransportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCPTransportTests.swift; sourceTree = "<group>"; };
+		F7B776F5C8E94427935A4D4F /* TransportThreadingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportThreadingTests.swift; sourceTree = "<group>"; };
+		FC0375E217813D0B1952992C /* TCPTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCPTransport.swift; sourceTree = "<group>"; };
+		FC23D2B1EFA15441BB458468 /* StatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusView.swift; sourceTree = "<group>"; };
+		FCC9E022ED99B9A1FF4ADB0D /* Profiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profiles.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		03E60B5C7C62A0979F63D0A4 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				5146406E8462D4E6FFA1FB56 /* Haptics.swift */,
+				FCC9E022ED99B9A1FF4ADB0D /* Profiles.swift */,
+				93E67871F9D603485040AA80 /* TimeAlign.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		0A1C5A1DA77FA55F52E28AE0 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				5C6642EAD430379B2A3E4227 /* Framing.swift */,
+				E04C534B077F518EFF2F0835 /* Models.swift */,
+				B9E7877F97E6FF1F55D95182 /* ParamSpec.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		1BF9F843671AB0C3BC4B455C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0F04E090A23A662A5DBD1192 /* Zvukar.app */,
+				B8CCEC56473357BFDB9A759A /* ZvukarTests.xctest */,
+				E2F50DA3A1885A91111614BB /* ZvukarUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2156E1E7D8C643FB05689857 /* Car */ = {
+			isa = PBXGroup;
+			children = (
+				AD3990651C39A6135857A7C7 /* CarBodyShapes.swift */,
+				CA8E8FAF34D11A6FCF3C3208 /* CarSpeaker.swift */,
+				7F3A9B782269FD004F4108F6 /* CarTopView.swift */,
+			);
+			path = Car;
+			sourceTree = "<group>";
+		};
+		38D8276053367770DBDBEAC8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2651DC6FB2C5C189D51F4E17 /* zvukar_profily.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4A5E24AE9355DD055B6D3868 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				11D651006CEB8EE97AD1BDA7 /* DSPStore.swift */,
+				9F7528CEF5043F77F11F6CD4 /* Throttler.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		565CAD1B09E1FE4827E00956 = {
+			isa = PBXGroup;
+			children = (
+				A7BB159002029231C923772A /* Zvukar */,
+				6EFE3A23E2821DB3FDDDBADA /* ZvukarTests */,
+				68C6B5DA76DDB1F49F3B3150 /* ZvukarUITests */,
+				1BF9F843671AB0C3BC4B455C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B115C063D3EC9928E4CA1EA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B5EA9C9510E07A4486251C52 /* PROTOKOL_VEKTORY.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		68C6B5DA76DDB1F49F3B3150 /* ZvukarUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4703A2080E6308BF16AC9D53 /* ZvukarUITests.swift */,
+			);
+			path = ZvukarUITests;
+			sourceTree = "<group>";
+		};
+		6EFE3A23E2821DB3FDDDBADA /* ZvukarTests */ = {
+			isa = PBXGroup;
+			children = (
+				A7FAA714B47E50DEC0F3E43A /* CarTopViewTests.swift */,
+				09F73F747D5D7C259048D69B /* DeviceSettingsTests.swift */,
+				DFA229B0ABBB5D06A775F89B /* FramingTests.swift */,
+				011D4F07912DC91E54FCF865 /* MappingTests.swift */,
+				40FB7A380ECC26E265DFC1D0 /* ModelTests.swift */,
+				01F049CA6A85201665B1B007 /* ResponsivenessTests.swift */,
+				497FC62C6718A37FEA30BC96 /* SnapshotTests.swift */,
+				92D42D5343D1138D7E1D61BF /* SoundFeatureTests.swift */,
+				4E7A01C78ED4EB87BA0ED2D7 /* SpecAndThrottleTests.swift */,
+				AF60C154DFC5F9A9B7F98DDE /* StoreTests.swift */,
+				EDEE8D912382B1FDCA7C9E67 /* TCPTransportTests.swift */,
+				F7B776F5C8E94427935A4D4F /* TransportThreadingTests.swift */,
+				5B115C063D3EC9928E4CA1EA /* Resources */,
+			);
+			path = ZvukarTests;
+			sourceTree = "<group>";
+		};
+		A7BB159002029231C923772A /* Zvukar */ = {
+			isa = PBXGroup;
+			children = (
+				4F9D80B5F01E5F34766A7269 /* Assets.xcassets */,
+				B37417A1DF8B069A3F36EDE9 /* App */,
+				0A1C5A1DA77FA55F52E28AE0 /* Protocol */,
+				38D8276053367770DBDBEAC8 /* Resources */,
+				4A5E24AE9355DD055B6D3868 /* Store */,
+				03E60B5C7C62A0979F63D0A4 /* Support */,
+				C44AFFAA0882D7C2D16D927A /* Transport */,
+				B05324CC195D2AEEE3A3CEAC /* Views */,
+			);
+			path = Zvukar;
+			sourceTree = "<group>";
+		};
+		B05324CC195D2AEEE3A3CEAC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7C94E02F8C18F187BD39A5BC /* ChannelsView.swift */,
+				468648ADA4D85161A9D5B4DC /* Controls.swift */,
+				EADE2EA5D71AF1D4CBA9C014 /* MainView.swift */,
+				3EC504F76079A45E19AD5A93 /* SoundView.swift */,
+				FC23D2B1EFA15441BB458468 /* StatusView.swift */,
+				7E684E193A2426AE1B50A6AF /* TimeAlignView.swift */,
+				2156E1E7D8C643FB05689857 /* Car */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B37417A1DF8B069A3F36EDE9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D1CC55E95619F297198BFDB3 /* ZvukarApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C44AFFAA0882D7C2D16D927A /* Transport */ = {
+			isa = PBXGroup;
+			children = (
+				99BB37540116EBAB463D81D9 /* BLETransport.swift */,
+				AD74983F71E82E2F680F82AD /* MessagePump.swift */,
+				6024B17D75280AD6E593DAE7 /* MockDevice.swift */,
+				FC0375E217813D0B1952992C /* TCPTransport.swift */,
+				3E5CE5C8BCC4A6FE51267069 /* Transport.swift */,
+			);
+			path = Transport;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		17B71867FE552C75F93B327A /* ZvukarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44563BEA8B7D2BF9AA01D23E /* Build configuration list for PBXNativeTarget "ZvukarUITests" */;
+			buildPhases = (
+				6A43CA1AF8254BDCB98E33E9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				78DB916CC8EA61B23442A4BC /* PBXTargetDependency */,
+			);
+			name = ZvukarUITests;
+			packageProductDependencies = (
+			);
+			productName = ZvukarUITests;
+			productReference = E2F50DA3A1885A91111614BB /* ZvukarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		65232323CEC8305CD4793255 /* ZvukarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F7618945371590500959AC3 /* Build configuration list for PBXNativeTarget "ZvukarTests" */;
+			buildPhases = (
+				3E843425D2C39EF6BE3878BC /* Sources */,
+				42A9EC66B3DFAC81FF3F3E65 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83330A997A59DA929F3B26DC /* PBXTargetDependency */,
+			);
+			name = ZvukarTests;
+			packageProductDependencies = (
+			);
+			productName = ZvukarTests;
+			productReference = B8CCEC56473357BFDB9A759A /* ZvukarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8CF267D7369CB6436E689389 /* Zvukar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CE5CAD497083926019C64F5 /* Build configuration list for PBXNativeTarget "Zvukar" */;
+			buildPhases = (
+				6EA15E0D007C339B487309BF /* Sources */,
+				2CB6B384137EE6B45F43477F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Zvukar;
+			packageProductDependencies = (
+			);
+			productName = Zvukar;
+			productReference = 0F04E090A23A662A5DBD1192 /* Zvukar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6F17B6F83DC1963CEE822F9F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					17B71867FE552C75F93B327A = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8CF267D7369CB6436E689389;
+					};
+					65232323CEC8305CD4793255 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+					};
+					8CF267D7369CB6436E689389 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CABD793E14AE310A9258F6BE /* Build configuration list for PBXProject "Zvukar" */;
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				cs,
+			);
+			mainGroup = 565CAD1B09E1FE4827E00956;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1BF9F843671AB0C3BC4B455C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8CF267D7369CB6436E689389 /* Zvukar */,
+				65232323CEC8305CD4793255 /* ZvukarTests */,
+				17B71867FE552C75F93B327A /* ZvukarUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CB6B384137EE6B45F43477F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72CA52726EEDC6049D811182 /* Assets.xcassets in Resources */,
+				ECC0C56E830A4FE403E9238A /* zvukar_profily.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42A9EC66B3DFAC81FF3F3E65 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9049AC944C5BF980CC40C59D /* PROTOKOL_VEKTORY.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E843425D2C39EF6BE3878BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44A06C75CEE4A36612B2A399 /* CarTopViewTests.swift in Sources */,
+				9EC18F5695904F0EFC0B7369 /* DeviceSettingsTests.swift in Sources */,
+				D41D744D94EF5371D8CA8CE1 /* FramingTests.swift in Sources */,
+				3A5B9E6A68EB10930F3414C5 /* MappingTests.swift in Sources */,
+				6C42117C5DC676FBE7F665CD /* ModelTests.swift in Sources */,
+				B5D421AEF33CDBA3F4FB6C6C /* ResponsivenessTests.swift in Sources */,
+				DB712B6B06FF108D18AFCBA4 /* SnapshotTests.swift in Sources */,
+				A58804084FAF0E53E263A52F /* SoundFeatureTests.swift in Sources */,
+				E7AC0B0397FA685F24FAEDE4 /* SpecAndThrottleTests.swift in Sources */,
+				F837492E88DEA47FABBE2397 /* StoreTests.swift in Sources */,
+				909DE91830934CB12AE57327 /* TCPTransportTests.swift in Sources */,
+				7FF820EA826447D269DDA41F /* TransportThreadingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A43CA1AF8254BDCB98E33E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DC014634EC4033FC2E9FA65 /* ZvukarUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EA15E0D007C339B487309BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB22943A301AA659300EF54A /* BLETransport.swift in Sources */,
+				90FCB8E2FEEF02C1B9F38A58 /* CarBodyShapes.swift in Sources */,
+				D0062E621A24012709ED7065 /* CarSpeaker.swift in Sources */,
+				210F1E19AB42C5E2B169D545 /* CarTopView.swift in Sources */,
+				1846643D2C5A4AB24CF78E35 /* ChannelsView.swift in Sources */,
+				A2E8C189211A938A086AB18D /* Controls.swift in Sources */,
+				B646C7FC2443C43019B3413F /* DSPStore.swift in Sources */,
+				7601FF14123221B65FC6E8E0 /* Framing.swift in Sources */,
+				5DE0C2FEA3D90F4A2D68C1F6 /* Haptics.swift in Sources */,
+				BB54BA28F80BF694FFACFA56 /* MainView.swift in Sources */,
+				9583EB0E6013548F3E8842CD /* MessagePump.swift in Sources */,
+				13F780D197CE63F6822E298F /* MockDevice.swift in Sources */,
+				52F2C2F2465E48B505681E2E /* Models.swift in Sources */,
+				41167D0CD55B2E27FC4ADD6C /* ParamSpec.swift in Sources */,
+				F35F352E0A833774CBEDBF63 /* Profiles.swift in Sources */,
+				FA4829D64381CFF8E6345589 /* SoundView.swift in Sources */,
+				87F91C5924D7F86F209FBA03 /* StatusView.swift in Sources */,
+				F57058A953407125E660EF45 /* TCPTransport.swift in Sources */,
+				C2E39BCB7235E872051645A6 /* Throttler.swift in Sources */,
+				1374CE778A7DBDAA29A0C574 /* TimeAlign.swift in Sources */,
+				04FCECFF4DD6AC067931579A /* TimeAlignView.swift in Sources */,
+				115163ACE1074B409F5E380C /* Transport.swift in Sources */,
+				D03AB9034BB8FCB0410C4BD5 /* ZvukarApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		78DB916CC8EA61B23442A4BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8CF267D7369CB6436E689389 /* Zvukar */;
+			targetProxy = 951625E5323EA002345893BD /* PBXContainerItemProxy */;
+		};
+		83330A997A59DA929F3B26DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8CF267D7369CB6436E689389 /* Zvukar */;
+			targetProxy = A2B9C7A67BECAB1CF67A3F5F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		32581306683690D04654BFD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Zvukar;
+			};
+			name = Release;
+		};
+		6DA297D0FEACB31725CABB71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7BAF4928D3EFA4FB73E21D20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = zvuCar;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "appka ovládá zvuk v autě přes bluetooth";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		995AA7B205CA9DE7F2F1127E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zvukar.app/Zvukar";
+			};
+			name = Release;
+		};
+		9A1AFC39EFBF4329BA3B2A29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Zvukar;
+			};
+			name = Debug;
+		};
+		AF7101FA4D9FAF5BBD5BDE85 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zvukar.app/Zvukar";
+			};
+			name = Debug;
+		};
+		CA5BE4D7E2D144BC51B0A4FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = zvuCar;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "appka ovládá zvuk v autě přes bluetooth";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zvukar;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F963F2ADC63AB287AF8DA9B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F7618945371590500959AC3 /* Build configuration list for PBXNativeTarget "ZvukarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF7101FA4D9FAF5BBD5BDE85 /* Debug */,
+				995AA7B205CA9DE7F2F1127E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		44563BEA8B7D2BF9AA01D23E /* Build configuration list for PBXNativeTarget "ZvukarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A1AFC39EFBF4329BA3B2A29 /* Debug */,
+				32581306683690D04654BFD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9CE5CAD497083926019C64F5 /* Build configuration list for PBXNativeTarget "Zvukar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA5BE4D7E2D144BC51B0A4FF /* Debug */,
+				7BAF4928D3EFA4FB73E21D20 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CABD793E14AE310A9258F6BE /* Build configuration list for PBXProject "Zvukar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DA297D0FEACB31725CABB71 /* Debug */,
+				F963F2ADC63AB287AF8DA9B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6F17B6F83DC1963CEE822F9F /* Project object */;
+}
